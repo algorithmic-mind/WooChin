@@ -1,0 +1,20 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B7AE0"/>
+      <stop offset="1" stop-color="#6E56CF"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="54" fill="url(#bg)"/>
+  <!-- دستهٔ کیف -->
+  <path d="M101 100 v-12 a27 27 0 0 1 54 0 v12"
+        fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+  <!-- بدنهٔ کیف خرید -->
+  <path d="M80 100 H176 a6 6 0 0 1 6 6.6 l-9 78 a20 20 0 0 1 -20 17.4 H103
+           a20 20 0 0 1 -20 -17.4 l-9 -78 A6 6 0 0 1 80 100 Z"
+        fill="#FFFFFF"/>
+  <!-- فلش مهاجرت (انتقال به مقصد) -->
+  <path d="M108 150 H146 M132 136 l16 14 -16 14"
+        fill="none" stroke="#6E56CF" stroke-width="11"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

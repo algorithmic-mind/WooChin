@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# WooChin runtime artifacts (پایگاه‌دادهٔ محلی، کلیدها، لاگ‌ها)
+*.db
+*.sqlite3
+*.key
+*.enc
+logs/
+*.log
